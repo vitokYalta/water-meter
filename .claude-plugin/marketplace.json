@@ -1,0 +1,5 @@
+{
+  "name": "water-meter",
+  "owner": { "name": "vitokYalta" },
+  "plugins": [{ "name": "water-meter", "source": "./" }]
+}

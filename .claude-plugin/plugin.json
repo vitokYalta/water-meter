@@ -1,0 +1,1 @@
+{ "name": "water-meter", "version": "0.1.0", "license": "MIT", "description": "Оценка воды на охлаждение дата-центра после каждого ответа Claude", "types": "./types/index.d.ts" }
